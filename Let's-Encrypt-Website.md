@@ -1,4 +1,4 @@
-# Welcome to the Let's Encrypt website wiki.
+# Let's Encrypt Website Wiki
 
 ## Want to submit an ACME client for consideration to be listed on our website? Follow these steps:
 
