@@ -1,4 +1,4 @@
-# Welcome to the Let's Encrypt website wiki. There are a few main ways to contribute:
+# Welcome to the Let's Encrypt website wiki.
 
 ## Want to submit an ACME client for consideration to be listed on our website? Follow these steps:
 
